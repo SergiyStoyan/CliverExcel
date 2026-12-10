@@ -19,7 +19,7 @@ namespace Cliver
     /// </summary>
     public partial class Excel : IDisposable
     {
-        public Excel(string file = null)
+        public Excel(string file)
         {
             File = file;
 
